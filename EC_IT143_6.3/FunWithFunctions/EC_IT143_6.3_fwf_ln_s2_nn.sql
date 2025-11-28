@@ -1,0 +1,3 @@
+﻿-- I think the last name is everything AFTER the first space.
+-- Example: "Maria Anders" → "Anders"
+-- Next step: write an ad hoc SQL query to test this idea.

@@ -1,0 +1,2 @@
+-- I think the first name is everything before the first space.
+-- Next step: Look at sample data and verify.

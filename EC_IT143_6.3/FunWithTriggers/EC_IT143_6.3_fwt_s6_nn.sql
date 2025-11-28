@@ -1,0 +1,4 @@
+-- Step 6: Ask the next question
+-- Can I track more metadata?
+-- Can I track the IP address or application that updated the row?
+-- Could I prevent certain users from updating certain fields?

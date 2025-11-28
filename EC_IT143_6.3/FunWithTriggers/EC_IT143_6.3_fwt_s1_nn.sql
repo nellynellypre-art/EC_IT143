@@ -1,0 +1,4 @@
+-- Step 1: Start with a question
+-- How can I automatically track WHEN a record was last modified?
+-- How can I automatically track WHO last modified the record?
+-- These updates should happen automatically and reliably every time a user updates the row.

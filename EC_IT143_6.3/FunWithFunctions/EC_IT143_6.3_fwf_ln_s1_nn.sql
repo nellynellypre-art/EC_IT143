@@ -1,0 +1,2 @@
+-- What is the simplest form of my new question?
+-- How do I extract the LAST name from ContactName?
